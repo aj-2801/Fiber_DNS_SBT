@@ -19,3 +19,6 @@ build/
 
 #Executable
 fiber_in_HIT_prog 
+# Source code withheld until publication
+src/
+*.f90

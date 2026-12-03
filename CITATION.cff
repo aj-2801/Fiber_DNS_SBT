@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the inertial slender-body theory paper listed under references."
+title: "Fiber_DNS_SBT: two-way-coupled DNS of inertial slender fibers settling through turbulence"
+type: software
+authors:
+  - family-names: Joshi
+    given-names: Anmol
+    affiliation: Cornell University
+  - family-names: Koch
+    given-names: Donald L.
+    affiliation: Cornell University
+repository-code: "https://github.com/aj-2801/Fiber_DNS_SBT"
+url: "https://github.com/aj-2801/Fiber_DNS_SBT"
+abstract: "Pseudo-spectral direct numerical simulation of forced homogeneous isotropic turbulence, two-way coupled to an inertial slender-body theory for rigid fibers that settle at finite Reynolds number and are longer than the Kolmogorov scale. Fortran with MPI. The source code will be released when the associated papers are published."
+keywords:
+  - turbulence
+  - direct numerical simulation
+  - pseudo-spectral method
+  - slender-body theory
+  - fiber suspensions
+  - particle-laden flow
+  - sedimentation
+  - Fortran
+  - MPI
+references:
+  - type: article
+    title: "An inertial slender-body theory"
+    authors:
+      - family-names: Joshi
+        given-names: Anmol
+      - family-names: Roy
+        given-names: Anubhab
+      - family-names: Sharma
+        given-names: Arjun
+      - family-names: Koch
+        given-names: Donald L.
+    year: 2026
+    journal: "arXiv preprint"
+    doi: 10.48550/arXiv.2607.02993
+    url: "https://arxiv.org/abs/2607.02993"
